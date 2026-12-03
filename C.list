@@ -978,11 +978,12 @@ host-suffix,zfrontier.com,direct
 host-suffix,zhipuai.cn,direct
 host-suffix,zlongame.com,direct
 host-suffix,zlonggame.com,direct
+host-suffix,zoom.com,proxy
+host-suffix,zoom.us,proxy
+host-suffix,ztgame.com,direct
 host-suffix,zuiyou.cn,direct
 host-suffix,zuiyou.com,direct
 host-suffix,zulonggame.com,direct
-host-suffix,zoom.com,proxy
-host-suffix,zoom.us,proxy
 host-suffix,azure.com,direct
 host-suffix,cn,direct
 
