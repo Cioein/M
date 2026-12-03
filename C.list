@@ -7,6 +7,7 @@ host,ip6-localhost,direct
 host,ip6-loopback,direct
 ip-cidr,127.0.0.0/8,direct
 ip6-cidr,::1/128,direct
+
 host,cdn.nba.com,proxy
 host,download.jetbrains.com,direct
 host,sp.nba.com,proxy
@@ -14,6 +15,7 @@ host,tags.nba.com,proxy
 host,tv.apple.com,proxy
 host,upos-sz-mirroralibstar1.bilivideo.com,proxy
 host,upos-sz-mirrorcosbstar1.bilivideo.com,proxy
+
 host-suffix,10086.cn,direct
 host-suffix,10play.com.au,proxy
 host-suffix,12123.com,direct
@@ -81,7 +83,7 @@ host-suffix,amazonvideodirect.com,proxy
 host-suffix,amc.com,proxy
 host-suffix,amcplus.com,proxy
 host-suffix,amemv.com,direct
-host-suffix,amplitude.com,reject
+host-suffix,amplitudes.com,reject
 host-suffix,antfin.com,direct
 host-suffix,antgroup.com,direct
 host-suffix,anthropic.com,proxy
@@ -982,9 +984,11 @@ host-suffix,zuiyou.com,direct
 host-suffix,zulonggame.com,direct
 host-suffix,azure.com,direct
 host-suffix,cn,direct
+
 host-wildcard,*googleadservices.com,reject
 host-wildcard,*googlesyndication.com,reject
 host-wildcard,*googleanalytics.com,reject
+
 host-keyword,aliyun,direct
 host-keyword,amap,direct
 host-keyword,amemv,direct
@@ -1024,6 +1028,7 @@ host-keyword,xiaomi,direct
 host-keyword,youtube,proxy
 host-keyword,zhuxiaobang,direct
 host-keyword,zijie,direct
+
 ip-cidr,10.0.0.0/8,direct
 ip-cidr,17.0.0.0/8,direct
 ip-cidr,100.64.0.0/10,direct
@@ -1036,6 +1041,7 @@ ip-cidr,185.76.151.0/24,proxy
 ip-cidr,5.28.192.0/18,proxy
 ip-cidr,91.108.0.0/16,proxy
 ip-cidr,95.161.64.0/20,proxy
+
 ip-asn,714,direct
 ip-asn,2906,proxy
 ip-asn,6507,proxy
@@ -1054,7 +1060,9 @@ ip-asn,54113,proxy
 ip-asn,62041,proxy
 ip-asn,63293,proxy
 ip-asn,393326,proxy
+
 GEOIP,CN,DIRECT
+
 user-agent,*12306*,direct
 user-agent,*Alipay*,direct
 user-agent,*AMap*,direct
@@ -1116,6 +1124,7 @@ user-agent,*Instagram*,proxy
 user-agent,*Telegram*,proxy
 user-agent,*Twitter*,proxy
 user-agent,*YouTube*,proxy
+
 ip-cidr,0.0.0.0/2,proxy
 ip-cidr,64.0.0.0/3,proxy
 ip-cidr,96.0.0.0/4,proxy
