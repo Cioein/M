@@ -1,5 +1,11 @@
 #!name=C
 
+host-suffix,adservice.google.com,reject
+host-suffix,adsrvr.org,reject
+host-suffix,app-measurement.com,reject
+host-suffix,googleadservices.com,reject
+host-suffix,googlesyndication.com,reject
+
 host-suffix,ddgksf2013.top,proxy
 
 host,localhost,direct
