@@ -1,6 +1,10 @@
 #!name=C
 
 host,localhost,direct
+host-suffix,localhost,direct
+host-suffix,localdomain,direct
+host,ip6-localhost,direct
+host,ip6-loopback,direct
 ip-cidr,127.0.0.0/8,direct
 ip6-cidr,::1/128,direct
 host,cdn.nba.com,proxy
@@ -987,7 +991,7 @@ host-keyword,amemv,direct
 host-keyword,bilibili,direct
 host-keyword,bytecdn,direct
 host-keyword,bytedance,direct
-host-keyword,bytedns,direct
+host-keyword,bydedns,direct
 host-keyword,byteimg,direct
 host-keyword,deepseek,direct
 host-keyword,dongchedi,direct
