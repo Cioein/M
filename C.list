@@ -267,7 +267,7 @@ host-suffix,doubao.com,direct
 host-suffix,doubaoapp.com,direct
 host-suffix,doubaocdn.com,direct
 host-suffix,doubaostatic.com,direct
-host-suffix,doublclick.net,reject
+host-suffix,doubleclick.net,reject
 host-suffix,douyin.com,direct
 host-suffix,douyinapp.com,direct
 host-suffix,douyincdn.com,direct
