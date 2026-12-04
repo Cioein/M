@@ -1128,6 +1128,20 @@ host-wildcard,*googleadservices.com,reject
 host-wildcard,*googlesyndication.com,reject
 host-wildcard,*googleanalytics.com,reject
 
+# Y-ROUTING-BOOST-START
+# YouTube CDN edge delivery
+host-suffix,gvt1.com,proxy
+host-suffix,gvt2.com,proxy
+host-suffix,gvt3.com,proxy
+# Instagram short links (ig.me already exists in Y)
+# Telegram official IPv4 range added to existing Telegram CIDR coverage
+ip-cidr,91.105.192.0/23,proxy
+# Telegram Messenger network ASN
+ip-asn,62014,proxy
+# Google regional domains and service endpoints not covered by the existing suffix list
+host-keyword,google,proxy
+# Y-ROUTING-BOOST-END
+
 host-keyword,aliyun,direct
 host-keyword,amap,direct
 host-keyword,amemv,direct
