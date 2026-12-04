@@ -1,7 +1,0 @@
-#!name=C-wechat
-
-host-suffix,wechatpay.com,direct
-host-suffix,wechatpay.hk,direct
-host-suffix,weixinbridge.com,direct
-host-suffix,wxwork.com,direct
-host-keyword,weixin,direct
