@@ -19,6 +19,12 @@ ip-cidr,127.0.0.0/8,direct
 ip6-cidr,::1/128,direct
 ip-cidr,224.0.0.0/4,direct
 
+host-suffix,wechatpay.com,direct
+host-suffix,wechatpay.hk,direct
+host-suffix,weixinbridge.com,direct
+host-suffix,wxwork.com,direct
+host-keyword,weixin,direct
+
 host,cdn.nba.com,proxy
 host,download.jetbrains.com,direct
 host,sp.nba.com,proxy
@@ -1073,6 +1079,7 @@ ip-asn,63293,proxy
 ip-asn,393326,proxy
 
 GEOIP,CN,DIRECT
+
 
 user-agent,*12306*,direct
 user-agent,*Alipay*,direct
