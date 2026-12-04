@@ -1,7 +1,5 @@
 #!name=Y
 
-# Y-ADDED-START
-# General ad networks and programmatic advertising
 host-suffix,adcolony.com,reject
 host-suffix,adform.net,reject
 host-suffix,adkernel.com,reject
@@ -52,13 +50,11 @@ host-suffix,undertone.com,reject
 host-suffix,vungle.com,reject
 host-suffix,yieldmo.com,reject
 host-suffix,zemanta.com,reject
-# Google ad delivery endpoints
 host,pagead2.googlesyndication.com,reject
 host,securepubads.g.doubleclick.net,reject
 host,googleads.g.doubleclick.net,reject
 host,adservice.google.com,reject
 host,partnerad.l.google.com,reject
-# China app ad and tracking endpoints
 host,hm.baidu.com,reject
 host,cpro.baidu.com,reject
 host,cb.baidu.com,reject
@@ -98,7 +94,6 @@ host-suffix,umeng.com,reject
 host-suffix,umengcloud.com,reject
 host-suffix,51.la,reject
 host-suffix,51yes.com,reject
-# Measurement, audience profiling and session replay
 host-suffix,clarity.ms,reject
 host-suffix,heap.io,reject
 host-suffix,parsely.com,reject
@@ -107,7 +102,6 @@ host-suffix,segment.com,reject
 host-suffix,trackjs.com,reject
 host-suffix,webtrekk.net,reject
 host-suffix,webtrends.com,reject
-# Existing Y ad/tracker rules retained
 host-suffix,clcknads.com,reject
 host-suffix,ipredictive.com,reject
 host-suffix,lijit.com,reject
@@ -120,10 +114,7 @@ host,umeng.com,reject
 host,umengcloud.com,reject
 host,51.la,reject
 host,51yes.com,reject
-# Y-ADDED-END
 
-# Y-SERVICE-ROUTING-START
-# Google regional domains: precise suffix matches instead of broad keyword matching
 host-suffix,google.co.uk,proxy
 host-suffix,google.co.jp,proxy
 host-suffix,google.com.au,proxy
@@ -142,12 +133,9 @@ host-suffix,google.it,proxy
 host-suffix,google.es,proxy
 host-suffix,google.nl,proxy
 host-suffix,google.pl,proxy
-# YouTube video CDN edge domains
 host-suffix,gvt1.com,proxy
 host-suffix,gvt2.com,proxy
 host-suffix,gvt3.com,proxy
-# Y-SERVICE-ROUTING-END
-
 
 host-suffix,adservice.google.com,reject
 host-suffix,adsrvr.org,reject
@@ -1155,8 +1143,6 @@ host-wildcard,*googleadservices.com,reject
 host-wildcard,*googlesyndication.com,reject
 host-wildcard,*googleanalytics.com,reject
 
-
-
 host-keyword,aliyun,direct
 host-keyword,amap,direct
 host-keyword,amemv,direct
@@ -1197,8 +1183,6 @@ host-keyword,youtube,proxy
 host-keyword,zhuxiaobang,direct
 host-keyword,zijie,direct
 
-
-
 ip-cidr,10.0.0.0/8,direct
 ip-cidr,17.0.0.0/8,direct
 ip-cidr,100.64.0.0/10,direct
@@ -1206,7 +1190,6 @@ ip-cidr,169.254.0.0/16,direct
 ip-cidr,172.16.0.0/12,direct
 ip-cidr,192.168.0.0/16,direct
 ip-cidr,255.255.255.255/32,direct
-# Telegram IPv4 ranges
 ip-cidr,91.105.192.0/23,proxy
 ip-cidr,149.154.0.0/16,proxy
 ip-cidr,185.76.151.0/24,proxy
@@ -1235,7 +1218,6 @@ ip-asn,63293,proxy
 ip-asn,393326,proxy
 
 GEOIP,CN,DIRECT
-
 
 user-agent,*12306*,direct
 user-agent,*Alipay*,direct
