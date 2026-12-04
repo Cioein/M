@@ -1064,6 +1064,7 @@ ip-cidr,149.154.160.0/20,proxy
 ip-cidr,185.76.151.0/24,proxy
 ip-asn,714,direct
 
+ip-asn,13414,proxy
 GEOIP,CN,DIRECT
 
 
