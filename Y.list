@@ -122,6 +122,33 @@ host,51.la,reject
 host,51yes.com,reject
 # Y-ADDED-END
 
+# Y-SERVICE-ROUTING-START
+# Google regional domains: precise suffix matches instead of broad keyword matching
+host-suffix,google.co.uk,proxy
+host-suffix,google.co.jp,proxy
+host-suffix,google.com.au,proxy
+host-suffix,google.com.br,proxy
+host-suffix,google.com.mx,proxy
+host-suffix,google.co.in,proxy
+host-suffix,google.co.kr,proxy
+host-suffix,google.com.sg,proxy
+host-suffix,google.com.tw,proxy
+host-suffix,google.com.tr,proxy
+host-suffix,google.com.vn,proxy
+host-suffix,google.de,proxy
+host-suffix,google.fr,proxy
+host-suffix,google.ca,proxy
+host-suffix,google.it,proxy
+host-suffix,google.es,proxy
+host-suffix,google.nl,proxy
+host-suffix,google.pl,proxy
+# YouTube video CDN edge domains
+host-suffix,gvt1.com,proxy
+host-suffix,gvt2.com,proxy
+host-suffix,gvt3.com,proxy
+# Y-SERVICE-ROUTING-END
+
+
 host-suffix,adservice.google.com,reject
 host-suffix,adsrvr.org,reject
 host-suffix,app-measurement.com,reject
@@ -1128,19 +1155,7 @@ host-wildcard,*googleadservices.com,reject
 host-wildcard,*googlesyndication.com,reject
 host-wildcard,*googleanalytics.com,reject
 
-# Y-ROUTING-BOOST-START
-# YouTube CDN edge delivery
-host-suffix,gvt1.com,proxy
-host-suffix,gvt2.com,proxy
-host-suffix,gvt3.com,proxy
-# Instagram short links (ig.me already exists in Y)
-# Telegram official IPv4 range added to existing Telegram CIDR coverage
-ip-cidr,91.105.192.0/23,proxy
-# Telegram Messenger network ASN
-ip-asn,62014,proxy
-# Google regional domains and service endpoints not covered by the existing suffix list
-host-keyword,google,proxy
-# Y-ROUTING-BOOST-END
+
 
 host-keyword,aliyun,direct
 host-keyword,amap,direct
@@ -1191,6 +1206,8 @@ ip-cidr,169.254.0.0/16,direct
 ip-cidr,172.16.0.0/12,direct
 ip-cidr,192.168.0.0/16,direct
 ip-cidr,255.255.255.255/32,direct
+# Telegram IPv4 ranges
+ip-cidr,91.105.192.0/23,proxy
 ip-cidr,149.154.0.0/16,proxy
 ip-cidr,185.76.151.0/24,proxy
 ip-cidr,5.28.192.0/18,proxy
@@ -1212,6 +1229,7 @@ ip-asn,32934,proxy
 ip-asn,36459,proxy
 ip-asn,46489,proxy
 ip-asn,54113,proxy
+ip-asn,62014,proxy
 ip-asn,62041,proxy
 ip-asn,63293,proxy
 ip-asn,393326,proxy
