@@ -1946,7 +1946,7 @@ host,open.kuaishouzt.com,reject
 host,open.kwaizt.com,reject
 host,open.snssdk.com,reject
 host,openadapi.fancydsp.com,reject
-host,optimus-ads.amap.com,reject
+host,optimus-ads.amap.com,direct
 host,orbit.jd.com,reject
 host,oss.cdn.aiclk.com,reject
 host,oth.eve.mdt.qq.com,reject
