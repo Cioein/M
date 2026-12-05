@@ -2268,3 +2268,6 @@ host-keyword,-ad.sm.cn,reject
 host-keyword,-ad.video.yximgs.com,reject
 host-keyword,-ad.wtzw.com,reject
 host-keyword,-be-pack-sign.pglstatp-toutiao.com,reject
+
+host-suffix,weibo.com,direct
+host-suffix,youku.com,direct
