@@ -1,9 +1,5 @@
 #!name=Y
 
-host,ad.12306.cn,direct
-host,mobads.baidu.com,direct
-host,mi.gdt.qq.com,direct
-host,open.e.kuaishou.com,direct
 
 host-suffix,adcolony.com,reject
 host-suffix,adform.net,reject
@@ -1946,7 +1942,6 @@ host,open.kuaishouzt.com,reject
 host,open.kwaizt.com,reject
 host,open.snssdk.com,reject
 host,openadapi.fancydsp.com,reject
-host,optimus-ads.amap.com,direct
 host,orbit.jd.com,reject
 host,oss.cdn.aiclk.com,reject
 host,oth.eve.mdt.qq.com,reject
