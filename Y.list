@@ -1,5 +1,10 @@
 #!name=Y
 
+host,ad.12306.cn,direct
+host,mobads.baidu.com,direct
+host,mi.gdt.qq.com,direct
+host,open.e.kuaishou.com,direct
+
 host-suffix,adcolony.com,reject
 host-suffix,adform.net,reject
 host-suffix,adkernel.com,reject
@@ -62,13 +67,11 @@ host,cpro.baidu.com,reject
 host,cb.baidu.com,reject
 host,union.baidu.com,reject
 host,pos.baidu.com,reject
-host,mobads.baidu.com,reject
 host,wn.pos.baidu.com,reject
 host,als.baidu.com,reject
 host,fclick.baidu.com,reject
 host,pgdt.gtimg.cn,reject
 host,gdt.qq.com,reject
-host,mi.gdt.qq.com,reject
 host,e.qq.com,reject
 host,ad.qq.com,reject
 host,adfilter.imtt.qq.com,reject
@@ -1340,7 +1343,6 @@ host,ad-scope.com.cn,reject
 host,ad-sdk-config.youdao.com,reject
 host,ad-splash-tracking.hktvmall.com,reject
 host,ad-splash.hktvmall.com,reject
-host,ad.12306.cn,reject
 host,ad.51wnl.com,reject
 host,ad.bn.netease.com,reject
 host,ad.bwton.com,reject
@@ -1940,7 +1942,6 @@ host,ogads-pa.clients6.google.com,reject
 host,omgmta.play.aiseet.atianqi.com,reject
 host,open-set-api.shenshiads.com,reject
 host,open.e.kuaishou.cn,reject
-host,open.e.kuaishou.com,reject
 host,open.kuaishouzt.com,reject
 host,open.kwaizt.com,reject
 host,open.snssdk.com,reject
