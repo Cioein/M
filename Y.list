@@ -1067,7 +1067,6 @@ host-suffix,weaviate.io,proxy
 host-suffix,wechat.com,direct
 host-suffix,wegame.com,direct
 host-suffix,weibo.cn,direct
-host-suffix,weibo.com,direct
 host-suffix,weightsandbiases.com,proxy
 host-suffix,weixin.com,direct
 host-suffix,wetransfer.com,proxy
@@ -1119,7 +1118,6 @@ host-suffix,yangkeduo.com,direct
 host-suffix,ycombinator.com,proxy
 host-suffix,yigemuhan.com,direct
 host-suffix,yimg.com,proxy
-host-suffix,youku.com,direct
 host-suffix,youtu.be,proxy
 host-suffix,youtube-nocookie.com,proxy
 host-suffix,youtube.com,proxy
@@ -1356,7 +1354,6 @@ host,ad.partner.gifshow.com,reject
 host,ad.player.baidu.com,reject
 host,ad.qingting.fm,reject
 host,ad.richmob.cn,reject
-host,ad.shenshiads.com,reject
 host,ad.shunchangzhixing.com,reject
 host,ad.tencentmusic.com,reject
 host,ad.v3mh.com,reject
@@ -1461,14 +1458,12 @@ host,adstats.tencentmusic.com,reject
 host,adstextview.qq.com,reject
 host,adstore-1252524079.file.myqcloud.com,reject
 host,adstore-index-1252524079.file.myqcloud.com,reject
-host,adstrategy.biz.weibo.com,reject
 host,adstudio-assets.scdn.co,reject
 host,adtago.s3.amazonaws.com,reject
 host,adtrack.quark.cn,reject
 host,adtracker.adfunlink.com,reject
 host,adtracker.medproad.com,reject
 host,adui.tg.meitu.com,reject
-host,adv-api.shenshiads.com,reject
 host,adv.sec.intl.miui.com,reject
 host,adv.sec.miui.com,reject
 host,advice-ads.s3.amazonaws.com,reject
@@ -1556,8 +1551,6 @@ host,api.kingdata.ksyun.com,reject
 host,api.shanghailingye.cn,reject
 host,api.ssp.xcultur.com,reject
 host,api.statsig.com,reject
-host,api.touch-moblie.com,reject
-host,api.yfanads.com,reject
 host,api5-normal-quic-lf.ixigua.com,reject
 host,apiyd.my91app.com,reject
 host,apmplus.volces.com,reject
@@ -1879,8 +1872,6 @@ host,luimg.baidu.com,reject
 host,m-adnet.hiaiabc.com,reject
 host,m.ad.zhangyue.com,reject
 host,m.atm.youku.com,reject
-host,m.shenshiads.com,reject
-host,m1.ad.10010.com,reject
 host,mapi.m.jd.com,reject
 host,masdkv6.3g.qq.com,reject
 host,mazu.m.qq.com,reject
@@ -1936,7 +1927,6 @@ host,o2o.api.xiaomi.com,reject
 host,offerwall.yandex.net,reject
 host,ogads-pa.clients6.google.com,reject
 host,omgmta.play.aiseet.atianqi.com,reject
-host,open-set-api.shenshiads.com,reject
 host,open.e.kuaishou.cn,reject
 host,open.kuaishouzt.com,reject
 host,open.kwaizt.com,reject
@@ -2044,7 +2034,6 @@ host,sdk.markmedia.com.cn,reject
 host,sdk.mobads.adwangmai.com,reject
 host,sdk.zhangyuyidong.cn,reject
 host,sdkapi.cloooud.com,reject
-host,sdkapp.uve.weibo.com,reject
 host,sdkauth.hpplay.cn,reject
 host,sdkconf.avlyun.com,reject
 host,sdkconfig.ad.intl.xiaomi.com,reject
@@ -2274,7 +2263,6 @@ host-suffix,adx.adwangmai.com,reject
 host-suffix,data.hicloud.com,reject
 host-suffix,ubixioe.com,reject
 host-suffix,vlion.cn,reject
-host-suffix,yfanads.com,reject
 host-suffix,zhangyuyidong.cn,reject
 host-keyword,-ad.sm.cn,reject
 host-keyword,-ad.video.yximgs.com,reject
