@@ -1297,17 +1297,6 @@ user-agent,*Telegram*,proxy
 user-agent,*Twitter*,proxy
 user-agent,*YouTube*,proxy
 
-ip-cidr,0.0.0.0/2,proxy
-ip-cidr,64.0.0.0/3,proxy
-ip-cidr,96.0.0.0/4,proxy
-ip-cidr,112.0.0.0/5,proxy
-ip-cidr,120.0.0.0/6,proxy
-ip-cidr,124.0.0.0/7,proxy
-ip-cidr,126.0.0.0/8,proxy
-ip-cidr,128.0.0.0/1,proxy
-
-# AWAvenue Ads Rule 1.7.9 - 2026-12-02
-# Converted to Quantumult X syntax; exact duplicates omitted
 ip-cidr,111.20.26.186/32,reject
 ip-cidr,112.84.130.73/32,reject
 ip-cidr,116.142.251.100/32,reject
@@ -1321,6 +1310,18 @@ ip-cidr,182.254.116.116/32,reject
 ip-cidr,203.205.137.89/32,reject
 ip-cidr,218.77.192.51/32,reject
 ip-cidr,38.190.225.166/32,reject
+
+ip-cidr,0.0.0.0/2,proxy
+ip-cidr,64.0.0.0/3,proxy
+ip-cidr,96.0.0.0/4,proxy
+ip-cidr,112.0.0.0/5,proxy
+ip-cidr,120.0.0.0/6,proxy
+ip-cidr,124.0.0.0/7,proxy
+ip-cidr,126.0.0.0/8,proxy
+ip-cidr,128.0.0.0/1,proxy
+
+# AWAvenue Ads Rule 1.7.9 - 2026-12-02
+# Converted to Quantumult X syntax; exact duplicates omitted
 host,1500020991.vodplayer.wxamedia.com,reject
 host,1500022744.vodplayer.wxamedia.com,reject
 host,1500026601.vodplayer.wxamedia.com,reject
