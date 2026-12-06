@@ -80,11 +80,6 @@ host,acs4baichuan.m.taobao.com,reject
 host,baichuan-sdk.alicdn.com,reject
 host,yk-ssp.ad.youku.com,reject
 host,ad.api.3g.youku.com,reject
-host,sdkconfig.ad.xiaomi.com,reject
-host,ad.mi.com,reject
-host,ad1.xiaomi.com,reject
-host,ad.intl.xiaomi.com,reject
-host,ads.huawei.com,reject
 host,hmma.baidu.com,reject
 host,mon.snssdk.com,reject
 host,ad.toutiao.com,reject
@@ -112,10 +107,6 @@ host-suffix,omtrdc.net,reject
 host-suffix,serving-sys.com,reject
 host-suffix,vidoomy.com,reject
 host-suffix,voicefive.com,reject
-host,umeng.com,reject
-host,umengcloud.com,reject
-host,51.la,reject
-host,51yes.com,reject
 
 host-suffix,google.co.uk,proxy
 host-suffix,google.co.jp,proxy
