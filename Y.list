@@ -1122,7 +1122,6 @@ host-suffix,yigemuhan.com,direct
 host-suffix,yimg.com,proxy
 host-suffix,shenshiads.com,reject
 host-suffix,yfanads.com,reject
-host-suffix,iyes.youku.com,reject
 host-suffix,innoads.cn,reject
 host-suffix,adlog-ztjy.szy.cn,reject
 host-suffix,youku.com,direct
