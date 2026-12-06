@@ -148,11 +148,6 @@ host,ip6-localhost,direct
 host,ip6-loopback,direct
 ip-cidr,127.0.0.0/8,direct
 ip-cidr,0.0.0.0/8,direct
-ip6-cidr,::1/128,direct
-ip6-cidr,::/128,direct
-ip6-cidr,fc00::/7,direct
-ip6-cidr,fe80::/10,direct
-ip6-cidr,ff00::/8,direct
 ip-cidr,224.0.0.0/4,direct
 
 host-suffix,wechatpay.com,direct
@@ -1196,11 +1191,6 @@ ip-cidr,149.154.160.0/20,proxy
 ip-cidr,91.105.192.0/23,proxy
 ip-cidr,91.108.20.0/22,proxy
 ip-cidr,185.76.151.0/24,proxy
-ip6-cidr,2001:b28:f23d::/48,proxy
-ip6-cidr,2001:b28:f23f::/48,proxy
-ip6-cidr,2001:67c:4e8::/48,proxy
-ip6-cidr,2001:b28:f23c::/48,proxy
-ip6-cidr,2a0a:f280::/32,proxy
 ip-cidr,17.0.0.0/8,direct
 ip-cidr,100.64.0.0/10,direct
 ip-cidr,169.254.0.0/16,direct
