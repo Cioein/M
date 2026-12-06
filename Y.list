@@ -136,7 +136,6 @@ host-suffix,app-measurement.com,reject
 host-suffix,googleadservices.com,reject
 host-suffix,googlesyndication.com,reject
 
-
 host,localhost,direct
 host-suffix,localhost,direct
 host-suffix,localdomain,direct
