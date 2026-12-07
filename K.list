@@ -1,4 +1,4 @@
-#!name=C
+#!name=K
 
 host,cdn.nba.com,proxy
 host,download.jetbrains.com,direct
