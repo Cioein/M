@@ -136,6 +136,17 @@ host-suffix,app-measurement.com,reject
 host-suffix,googleadservices.com,reject
 host-suffix,googlesyndication.com,reject
 
+host,localhost,direct
+host-suffix,localhost,direct
+host-suffix,localdomain,direct
+host-suffix,local,direct
+host-suffix,lan,direct
+host-suffix,home.arpa,direct
+host,ip6-localhost,direct
+host,ip6-loopback,direct
+ip-cidr,127.0.0.0/8,direct
+ip-cidr,0.0.0.0/8,direct
+ip-cidr,224.0.0.0/4,direct
 
 host-suffix,wechatpay.com,direct
 host-suffix,wechatpay.hk,direct
@@ -1168,6 +1179,7 @@ host-keyword,youtube,proxy
 host-keyword,zhuxiaobang,direct
 host-keyword,zijie,direct
 
+ip-cidr,10.0.0.0/8,direct
 ip-cidr,91.108.56.0/22,proxy
 ip-cidr,91.108.4.0/22,proxy
 ip-cidr,91.108.8.0/22,proxy
@@ -1178,6 +1190,10 @@ ip-cidr,91.105.192.0/23,proxy
 ip-cidr,91.108.20.0/22,proxy
 ip-cidr,185.76.151.0/24,proxy
 ip-cidr,17.0.0.0/8,direct
+ip-cidr,100.64.0.0/10,direct
+ip-cidr,169.254.0.0/16,direct
+ip-cidr,172.16.0.0/12,direct
+ip-cidr,192.168.0.0/16,direct
 ip-cidr,255.255.255.255/32,direct
 
 ip-asn,714,direct
@@ -1200,6 +1216,7 @@ ip-asn,62041,proxy
 ip-asn,63293,proxy
 ip-asn,393326,proxy
 
+GEOIP,CN,DIRECT
 
 user-agent,*12306*,direct
 user-agent,*Alipay*,direct
@@ -1263,3 +1280,11 @@ user-agent,*Telegram*,proxy
 user-agent,*Twitter*,proxy
 user-agent,*YouTube*,proxy
 
+ip-cidr,0.0.0.0/2,proxy
+ip-cidr,64.0.0.0/3,proxy
+ip-cidr,96.0.0.0/4,proxy
+ip-cidr,112.0.0.0/5,proxy
+ip-cidr,120.0.0.0/6,proxy
+ip-cidr,124.0.0.0/7,proxy
+ip-cidr,126.0.0.0/8,proxy
+ip-cidr,128.0.0.0/1,proxy
