@@ -1196,7 +1196,6 @@ ip-cidr,172.16.0.0/12,direct
 ip-cidr,192.168.0.0/16,direct
 ip-cidr,255.255.255.255/32,direct
 
-GEOIP,CN,DIRECT
 ip-asn,714,direct
 ip-asn,2906,proxy
 ip-asn,6507,proxy
