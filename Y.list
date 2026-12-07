@@ -1116,8 +1116,6 @@ host-suffix,local,direct
 host-suffix,lan,direct
 host-suffix,home.arpa,direct
 
-host-wildcard,*googleadservices.com,reject
-host-wildcard,*googlesyndication.com,reject
 host-wildcard,*googleanalytics.com,reject
 
 host-keyword,weixin,direct
