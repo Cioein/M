@@ -1115,6 +1115,19 @@ host-suffix,localdomain,direct
 host-suffix,local,direct
 host-suffix,lan,direct
 host-suffix,home.arpa,direct
+host-suffix,astrill.com,proxy
+host-suffix,dnsleaktest.com,proxy
+host-suffix,dnsleak.com,proxy
+host-suffix,expressvpn.com,proxy
+host-suffix,nordvpn.com,proxy
+host-suffix,surfshark.com,proxy
+host-suffix,ipleak.net,proxy
+host-suffix,perfect-privacy.com,proxy
+host-suffix,browserleaks.com,proxy
+host-suffix,browserleaks.org,proxy
+host-suffix,vpnunlimited.com,proxy
+host-suffix,whoer.net,proxy
+host-suffix,whrq.net,proxy
 
 host-wildcard,*googleanalytics.com,reject
 
