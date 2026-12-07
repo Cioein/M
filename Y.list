@@ -1,9 +1,5 @@
 #!name=Y
 
-host,pagead2.googlesyndication.com,reject
-host,securepubads.g.doubleclick.net,reject
-host,googleads.g.doubleclick.net,reject
-host,adservice.google.com,reject
 host,partnerad.l.google.com,reject
 host,hm.baidu.com,reject
 host,cpro.baidu.com,reject
@@ -32,7 +28,6 @@ host,hmma.baidu.com,reject
 host,mon.snssdk.com,reject
 host,ad.toutiao.com,reject
 host,ad.zijieapi.com,reject
-host,ad.pangolin-sdk-toutiao.com,reject
 host,cdn.nba.com,proxy
 host,download.jetbrains.com,direct
 host,sp.nba.com,proxy
@@ -1115,7 +1110,6 @@ host-suffix,m.me,proxy
 host-suffix,t.co,proxy
 host-suffix,t.me,proxy
 host-suffix,x.ai,proxy
-host-suffix,cn,direct
 host-suffix,localhost,direct
 host-suffix,localdomain,direct
 host-suffix,local,direct
