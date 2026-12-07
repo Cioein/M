@@ -9,8 +9,6 @@ host-suffix,adsafeprotected.com,reject
 host-suffix,advertising.com,reject
 host-suffix,adzerk.net,reject
 host-suffix,amazon-adsystem.com,reject
-host-suffix,ads-twitter.com,reject
-host,ads-api.twitter.com,reject
 host-suffix,applovin.com,reject
 host-suffix,applvn.com,reject
 host-suffix,bidswitch.net,reject
@@ -1169,7 +1167,6 @@ host-keyword,telegram,proxy
 host-keyword,tencent,direct
 host-keyword,tiktok,proxy
 host-keyword,toutiao,direct
-host-keyword,twitter,proxy
 host-keyword,ulikecam,direct
 host-keyword,volcengine,direct
 host-keyword,volces,direct
