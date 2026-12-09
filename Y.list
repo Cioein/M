@@ -200,6 +200,8 @@ host-suffix,claudeusercontent.com,proxy
 host-suffix,githubusercontent.com,proxy
 host-suffix,googleusercontent.com,proxy
 host-suffix,huoshanxiaoshipin.net,direct
+host-suffix,xiachufang.com,direct
+host-suffix,lanfanapp.com,direct
 host-suffix,scorecardresearch.com,reject
 host-suffix,google-analytics.com,reject
 host-suffix,googletagmanager.com,reject
