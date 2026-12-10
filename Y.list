@@ -2,8 +2,6 @@
 
 
 # 微博广告拦截（仅广告服务域名）
-host,sdkapp.uve.weibo.com,reject
-host,wbapp.uve.weibo.com,reject
 host,partnerad.l.google.com,reject
 host,hm.baidu.com,reject
 host,cpro.baidu.com,reject
