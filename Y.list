@@ -1,6 +1,5 @@
 #!name=Y
 
-
 host,partnerad.l.google.com,reject
 host,hm.baidu.com,reject
 host,cpro.baidu.com,reject
