@@ -38,13 +38,7 @@ host,ads-img-al.xhscdn.com,reject
 host,ads-video-al.xhscdn.com,reject
 host,ads-video-qc.xhscdn.com,reject
 host-suffix,optimus-ads.amap.com,reject
-host,adsehera.ximalaya.com,reject
-host,adse.wsa.ximalaya.com,reject
-host,adbehavior.ximalaya.com,reject
-host,adbehavior.wsa.ximalaya.com,reject
 host-suffix,ad.ximalaya.com,reject
-host-suffix,adse.ximalaya.com,reject
-host-suffix,adse-v2.ximalaya.com,reject
 host,ad.bn.netease.com,reject
 host-suffix,mr.da.netease.com,reject
 host-suffix,pr.da.netease.com,reject
