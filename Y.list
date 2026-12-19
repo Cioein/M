@@ -1100,23 +1100,14 @@ ip-cidr,172.16.0.0/12,direct
 ip-cidr,192.168.0.0/16,direct
 
 ip-asn,714,direct
-ip-asn,2906,proxy
-ip-asn,6507,proxy
 ip-asn,8403,proxy
-ip-asn,11251,proxy
 ip-asn,13414,proxy
 ip-asn,15169,proxy
-ip-asn,22604,proxy
-ip-asn,23286,proxy
-ip-asn,23344,proxy
-ip-asn,32590,proxy
 ip-asn,32934,proxy
 ip-asn,36459,proxy
-ip-asn,46489,proxy
 ip-asn,54113,proxy
 ip-asn,62014,proxy
 ip-asn,62041,proxy
 ip-asn,63293,proxy
-ip-asn,393326,proxy
 
 GEOIP,CN,DIRECT
