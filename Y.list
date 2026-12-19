@@ -39,7 +39,6 @@ host,tags.nba.com,proxy
 host,tv.apple.com,proxy
 host,upos-sz-mirroralibstar1.bilivideo.com,proxy
 host,upos-sz-mirrorcosbstar1.bilivideo.com,proxy
-host,localhost,direct
 host,browser-intake-datadoghq.com,proxy
 host,o207216.ingest.sentry.io,proxy
 host,o207216.ingest.us.sentry.io,proxy
