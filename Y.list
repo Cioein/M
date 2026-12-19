@@ -256,7 +256,6 @@ host-suffix,bilibilitoy.com,direct
 host-suffix,bilibiliyoo.com,direct
 host-suffix,byteoversea.com,proxy
 host-suffix,chinamobile.com,direct
-host-suffix,dailymotion.com,proxy
 host-suffix,didichuxing.com,direct
 host-suffix,discoveryuk.com,proxy
 host-suffix,doubleclick.net,reject
@@ -328,7 +327,6 @@ host-suffix,skyscanner.net,proxy
 host-suffix,slack-edge.com,proxy
 host-suffix,slack-imgs.com,proxy
 host-suffix,soundcloud.com,proxy
-host-suffix,spotifycdn.com,proxy
 host-suffix,stripe.network,proxy
 host-suffix,techcrunch.com,proxy
 host-suffix,telegram.space,proxy
@@ -372,7 +370,6 @@ host-suffix,douyincdn.com,direct
 host-suffix,douyinpic.com,direct
 host-suffix,douyinvod.com,direct
 host-suffix,economist.com,proxy
-host-suffix,ext-twitch.tv,proxy
 host-suffix,fanqieapp.com,direct
 host-suffix,fullstory.com,reject
 host-suffix,githubapp.com,proxy
@@ -402,7 +399,6 @@ host-suffix,photoroom.com,proxy
 host-suffix,photoshop.com,proxy
 host-suffix,pinduoduo.com,direct
 host-suffix,pinterest.com,proxy
-host-suffix,plex.services,proxy
 host-suffix,qishuiyin.com,direct
 host-suffix,rust-lang.org,proxy
 host-suffix,sensetime.com,direct
@@ -410,8 +406,6 @@ host-suffix,speechify.com,proxy
 host-suffix,sudowrite.com,proxy
 host-suffix,tanchishe.com,direct
 host-suffix,tiktokcdn.com,proxy
-host-suffix,twitchcdn.net,proxy
-host-suffix,twitchsvc.net,proxy
 host-suffix,wikibooks.org,proxy
 host-suffix,wikimedia.org,proxy
 host-suffix,wikipedia.org,proxy
@@ -468,8 +462,6 @@ host-suffix,minimaxi.com,direct
 host-suffix,missevan.com,direct
 host-suffix,mixpanel.com,reject
 host-suffix,mzstatic.com,direct
-host-suffix,niconico.com,proxy
-host-suffix,nicovideo.jp,proxy
 host-suffix,onedrive.com,direct
 host-suffix,outbrain.com,reject
 host-suffix,periscope.tv,proxy
@@ -490,7 +482,6 @@ host-suffix,typeform.com,proxy
 host-suffix,unionpay.com,direct
 host-suffix,unsplash.com,proxy
 host-suffix,usatoday.com,proxy
-host-suffix,vimeocdn.com,proxy
 host-suffix,whatsapp.com,proxy
 host-suffix,whatsapp.net,proxy
 host-suffix,wikidata.org,proxy
@@ -507,7 +498,6 @@ host-suffix,alibaba.com,direct
 host-suffix,alitrip.com,direct
 host-suffix,applepay.cn,direct
 host-suffix,archive.org,proxy
-host-suffix,audible.com,proxy
 host-suffix,bamgrid.com,proxy
 host-suffix,behance.net,proxy
 host-suffix,bestbuy.com,proxy
@@ -572,22 +562,18 @@ host-suffix,notion.site,proxy
 host-suffix,nytimes.com,proxy
 host-suffix,olacabs.com,proxy
 host-suffix,outlook.com,direct
-host-suffix,pandora.com,proxy
 host-suffix,patreon.com,proxy
 host-suffix,pinecone.io,proxy
 host-suffix,pipixia.com,direct
-host-suffix,plexapp.com,proxy
 host-suffix,qdrant.tech,proxy
 host-suffix,qingting.fm,direct
 host-suffix,qqmusic.com,direct
 host-suffix,reuters.com,proxy
 host-suffix,revolut.com,proxy
-host-suffix,rokuinc.com,proxy
 host-suffix,sankuai.com,direct
 host-suffix,sephora.com,proxy
 host-suffix,shopify.com,proxy
 host-suffix,soulapp.com,direct
-host-suffix,spotify.com,proxy
 host-suffix,stepfun.com,direct
 host-suffix,tabnine.com,proxy
 host-suffix,taboola.com,reject
@@ -627,7 +613,6 @@ host-suffix,costco.com,proxy
 host-suffix,criteo.com,reject
 host-suffix,cursor.com,proxy
 host-suffix,deepai.org,proxy
-host-suffix,deezer.com,proxy
 host-suffix,discord.gg,proxy
 host-suffix,docker.com,proxy
 host-suffix,doubao.com,direct
@@ -766,7 +751,6 @@ host-suffix,iqiyi.net,direct
 host-suffix,janky.com,proxy
 host-suffix,jasper.ai,proxy
 host-suffix,jdpay.com,direct
-host-suffix,jtvnw.net,proxy
 host-suffix,kakao.com,proxy
 host-suffix,kayak.com,proxy
 host-suffix,kugou.com,direct
@@ -784,7 +768,6 @@ host-suffix,npmjs.org,proxy
 host-suffix,openx.net,reject
 host-suffix,pipix.com,direct
 host-suffix,proton.me,proxy
-host-suffix,qobuz.com,proxy
 host-suffix,quora.com,proxy
 host-suffix,remove.bg,proxy
 host-suffix,runpod.io,proxy
@@ -793,17 +776,13 @@ host-suffix,skype.com,proxy
 host-suffix,slack.com,proxy
 host-suffix,taptap.io,proxy
 host-suffix,taptap.tw,proxy
-host-suffix,tidal.com,proxy
 host-suffix,tmall.com,direct
 host-suffix,topys.com,direct
-host-suffix,ttvnw.net,proxy
 host-suffix,twimg.com,proxy
-host-suffix,twitch.tv,proxy
 host-suffix,twttr.com,proxy
 host-suffix,venmo.com,proxy
 host-suffix,viber.com,proxy
 host-suffix,viggle.ai,proxy
-host-suffix,vimeo.com,proxy
 host-suffix,weibo.com,direct
 host-suffix,wired.com,proxy
 host-suffix,yahoo.com,proxy
@@ -847,7 +826,6 @@ host-suffix,ikea.com,proxy
 host-suffix,iqiyi.cn,direct
 host-suffix,jira.com,proxy
 host-suffix,jkao.com,direct
-host-suffix,joox.com,proxy
 host-suffix,kick.com,proxy
 host-suffix,kimi.com,direct
 host-suffix,kuwo.com,direct
@@ -863,12 +841,10 @@ host-suffix,mubi.com,proxy
 host-suffix,nike.com,proxy
 host-suffix,otter.ai,proxy
 host-suffix,pika.art,proxy
-host-suffix,plex.com,proxy
 host-suffix,psbc.com,direct
 host-suffix,pypi.org,proxy
 host-suffix,qiyi.com,direct
 host-suffix,qlogo.cn,direct
-host-suffix,roku.com,proxy
 host-suffix,scite.ai,proxy
 host-suffix,snap.com,proxy
 host-suffix,sora.com,proxy
@@ -884,7 +860,6 @@ host-suffix,trip.com,proxy
 host-suffix,uber.com,proxy
 host-suffix,udio.com,proxy
 host-suffix,ulta.com,proxy
-host-suffix,vudu.com,proxy
 host-suffix,wandb.ai,proxy
 host-suffix,weibo.cn,direct
 host-suffix,wetv.com,proxy
@@ -920,7 +895,6 @@ host-suffix,kimi.ai,direct
 host-suffix,krea.ai,proxy
 host-suffix,line.me,proxy
 host-suffix,mac.com,direct
-host-suffix,max.com,proxy
 host-suffix,mega.nz,proxy
 host-suffix,meta.ai,proxy
 host-suffix,mlb.com,proxy
@@ -933,7 +907,6 @@ host-suffix,nhl.com,proxy
 host-suffix,nico.ms,proxy
 host-suffix,npr.org,proxy
 host-suffix,play.ht,proxy
-host-suffix,plex.tv,proxy
 host-suffix,poe.com,proxy
 host-suffix,pplx.ai,proxy
 host-suffix,pscp.tv,proxy
@@ -942,7 +915,6 @@ host-suffix,qpic.cn,direct
 host-suffix,redd.it,proxy
 host-suffix,rtve.es,proxy
 host-suffix,rytr.me,proxy
-host-suffix,scdn.co,proxy
 host-suffix,sho.com,proxy
 host-suffix,sina.cn,direct
 host-suffix,sky.com,proxy
