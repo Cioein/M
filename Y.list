@@ -39,7 +39,6 @@ host,tags.nba.com,proxy
 host,tv.apple.com,proxy
 host,upos-sz-mirroralibstar1.bilivideo.com,proxy
 host,upos-sz-mirrorcosbstar1.bilivideo.com,proxy
-host,localhost,direct
 host,browser-intake-datadoghq.com,proxy
 host,o207216.ingest.sentry.io,proxy
 host,o207216.ingest.us.sentry.io,proxy
@@ -161,7 +160,6 @@ host-suffix,steamuserimages-a.akamaihd.net,proxy
 host-suffix,steamcdn-a.akamaihd.net,proxy
 host-suffix,copilot.microsoft.com,proxy
 host-suffix,adlog-ztjy.szy.cn,reject
-host-suffix,api.together.xyz,proxy
 host-suffix,mcdonalds.com.cn,direct
 host-suffix,openai.azure.com,proxy
 host-suffix,autohome.com.cn,direct
