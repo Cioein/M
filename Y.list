@@ -167,7 +167,6 @@ host-suffix,openai.azure.com,proxy
 host-suffix,autohome.com.cn,direct
 host-suffix,cmbchina.com.cn,direct
 host-suffix,bbcmedia.co.uk,proxy
-host-suffix,nintendo.co.jp,proxy
 host-suffix,tv-asahi.co.jp,proxy
 host-suffix,tv-tokyo.co.jp,proxy
 host-suffix,10play.com.au,proxy
@@ -224,7 +223,6 @@ host-suffix,crunchyrollcdn.com,proxy
 host-suffix,crunchyrollsvc.com,proxy
 host-suffix,githubuniverse.com,proxy
 host-suffix,happy-elements.com,direct
-host-suffix,honkaistarrail.com,proxy
 host-suffix,icloud-content.com,direct
 host-suffix,ihuoshanstatic.com,direct
 host-suffix,oaiusercontent.com,proxy
@@ -235,7 +233,6 @@ host-suffix,alipayobjects.com,direct
 host-suffix,creativecloud.com,proxy
 host-suffix,discoveryplus.com,proxy
 host-suffix,easyanticheat.net,proxy
-host-suffix,genshinimpact.com,proxy
 host-suffix,githubcopilot.com,proxy
 host-suffix,githubpreview.dev,proxy
 host-suffix,githubsupport.com,proxy
@@ -243,7 +240,6 @@ host-suffix,happyelements.com,direct
 host-suffix,hongguoduanju.com,direct
 host-suffix,huoshanstatic.com,direct
 host-suffix,jiakaobaodian.com,direct
-host-suffix,levelinfinite.com,proxy
 host-suffix,paramountplus.com,proxy
 host-suffix,paypalobjects.com,proxy
 host-suffix,stackexchange.com,proxy
@@ -280,7 +276,6 @@ host-suffix,telegram-cdn.org,proxy
 host-suffix,tencentgames.com,direct
 host-suffix,unrealengine.com,proxy
 host-suffix,woodfunction.com,direct
-host-suffix,xboxservices.com,proxy
 host-suffix,alibaba-inc.com,direct
 host-suffix,aliyundrive.com,direct
 host-suffix,aliyundrive.net,direct
@@ -313,8 +308,6 @@ host-suffix,kickstarter.com,proxy
 host-suffix,lilith-soft.com,proxy
 host-suffix,mastodon.online,proxy
 host-suffix,mastodon.social,proxy
-host-suffix,playstation.com,proxy
-host-suffix,playstation.net,proxy
 host-suffix,primevideo.info,proxy
 host-suffix,producthunt.com,proxy
 host-suffix,redditmedia.com,proxy
@@ -361,7 +354,6 @@ host-suffix,hailuoai.video,direct
 host-suffix,hongguoapp.com,direct
 host-suffix,hotstarext.com,proxy
 host-suffix,huaxiaozhu.com,direct
-host-suffix,huggingface.co,proxy
 host-suffix,hulustream.com,proxy
 host-suffix,hyperbolic.xyz,proxy
 host-suffix,icourse163.org,direct
@@ -369,7 +361,6 @@ host-suffix,lambdalabs.com,proxy
 host-suffix,larkoffice.com,direct
 host-suffix,lemon8-app.com,proxy
 host-suffix,lilithgame.com,direct
-host-suffix,midjourney.com,proxy
 host-suffix,nflxsearch.net,proxy
 host-suffix,notability.com,proxy
 host-suffix,paperspace.com,proxy
@@ -433,9 +424,6 @@ host-suffix,douyincdn.com,direct
 host-suffix,douyinpic.com,direct
 host-suffix,douyinvod.com,direct
 host-suffix,economist.com,proxy
-host-suffix,elevenlabs.io,proxy
-host-suffix,epicgames.com,proxy
-host-suffix,epicgames.dev,proxy
 host-suffix,ext-twitch.tv,proxy
 host-suffix,fanqieapp.com,direct
 host-suffix,fullstory.com,reject
@@ -446,7 +434,6 @@ host-suffix,grammarly.com,proxy
 host-suffix,growingio.com,reject
 host-suffix,hbomaxcdn.com,proxy
 host-suffix,hongguotv.com,direct
-host-suffix,hoyoverse.com,proxy
 host-suffix,instagram.com,proxy
 host-suffix,jetbrains.com,proxy
 host-suffix,jiocinema.com,proxy
@@ -467,7 +454,6 @@ host-suffix,openrouter.ai,proxy
 host-suffix,ovitalmap.com,direct
 host-suffix,paramount.com,proxy
 host-suffix,peacocktv.com,proxy
-host-suffix,perplexity.ai,proxy
 host-suffix,photoroom.com,proxy
 host-suffix,photoshop.com,proxy
 host-suffix,pinduoduo.com,direct
@@ -476,8 +462,6 @@ host-suffix,plex.services,proxy
 host-suffix,primevideo.cc,proxy
 host-suffix,primevideo.tv,proxy
 host-suffix,qishuiyin.com,direct
-host-suffix,replicate.com,proxy
-host-suffix,riotgames.com,proxy
 host-suffix,rust-lang.org,proxy
 host-suffix,sensetime.com,direct
 host-suffix,skysports.com,proxy
@@ -518,7 +502,6 @@ host-suffix,biliintl.com,proxy
 host-suffix,bilivideo.cn,direct
 host-suffix,calendly.com,proxy
 host-suffix,channel4.com,proxy
-host-suffix,character.ai,proxy
 host-suffix,cmbchina.com,direct
 host-suffix,crazyegg.com,reject
 host-suffix,dazn-api.com,proxy
@@ -553,19 +536,15 @@ host-suffix,mixpanel.com,reject
 host-suffix,mzstatic.com,direct
 host-suffix,niconico.com,proxy
 host-suffix,nicovideo.jp,proxy
-host-suffix,nintendo.com,proxy
-host-suffix,nintendo.net,proxy
 host-suffix,onedrive.com,direct
 host-suffix,outbrain.com,reject
 host-suffix,periscope.tv,proxy
 host-suffix,politico.com,proxy
 host-suffix,pubmatic.com,reject
 host-suffix,quillbot.com,proxy
-host-suffix,runwayml.com,proxy
 host-suffix,sambanova.ai,proxy
 host-suffix,showtime.com,proxy
 host-suffix,snapchat.com,proxy
-host-suffix,stability.ai,proxy
 host-suffix,steamdb.info,proxy
 host-suffix,substack.com,proxy
 host-suffix,synthesia.io,proxy
@@ -585,7 +564,6 @@ host-suffix,whatsapp.net,proxy
 host-suffix,wikidata.org,proxy
 host-suffix,wikinews.org,proxy
 host-suffix,windsurf.com,proxy
-host-suffix,xboxlive.com,proxy
 host-suffix,ximalaya.com,direct
 host-suffix,ximalaya.net,direct
 host-suffix,yumchina.com,direct
@@ -1021,7 +999,6 @@ host-suffix,wetv.com,proxy
 host-suffix,wetv.vip,proxy
 host-suffix,wise.com,proxy
 host-suffix,wish.com,proxy
-host-suffix,xbox.com,proxy
 host-suffix,xmly.com,direct
 host-suffix,yimg.com,proxy
 host-suffix,youtu.be,proxy
