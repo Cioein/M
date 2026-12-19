@@ -517,7 +517,6 @@ host-suffix,facebook.com,proxy
 host-suffix,facebook.net,proxy
 host-suffix,fireflies.ai,proxy
 host-suffix,fireworks.ai,proxy
-host-suffix,fortnite.com,proxy
 host-suffix,globaltv.com,proxy
 host-suffix,hailuoai.com,direct
 host-suffix,icedrive.net,proxy
@@ -876,7 +875,6 @@ host-suffix,npmjs.org,proxy
 host-suffix,openx.net,reject
 host-suffix,pipix.com,direct
 host-suffix,proton.me,proxy
-host-suffix,qimao.com,direct
 host-suffix,qobuz.com,proxy
 host-suffix,quora.com,proxy
 host-suffix,remove.bg,proxy
@@ -1183,7 +1181,6 @@ user-agent,*Ovital*,direct
 user-agent,*Pinduoduo*,direct
 user-agent,*Pipixia*,direct
 user-agent,*PSBC*,direct
-user-agent,*Qimao*,direct
 user-agent,*Qishui*,direct
 user-agent,*QQLive*,direct
 user-agent,*QQMail*,direct
