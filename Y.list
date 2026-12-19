@@ -156,8 +156,6 @@ host-suffix,wxwork.com,direct
 host-suffix,github-cloud.s3.amazonaws.com,proxy
 host-suffix,push-apple.com.akadns.net,direct
 host-suffix,apple.com.akadns.net,direct
-host-suffix,steamuserimages-a.akamaihd.net,proxy
-host-suffix,steamcdn-a.akamaihd.net,proxy
 host-suffix,copilot.microsoft.com,proxy
 host-suffix,adlog-ztjy.szy.cn,reject
 host-suffix,mcdonalds.com.cn,direct
@@ -213,10 +211,8 @@ host-suffix,disneystreaming.com,proxy
 host-suffix,githubhackathon.com,proxy
 host-suffix,microsoftonline.com,direct
 host-suffix,showtimeanytime.com,proxy
-host-suffix,zenlesszonezero.com,proxy
 host-suffix,apple-cloudkit.com,direct
 host-suffix,bilibilihelper.com,direct
-host-suffix,counter-strike.net,proxy
 host-suffix,crunchyrollcdn.com,proxy
 host-suffix,crunchyrollsvc.com,proxy
 host-suffix,githubuniverse.com,proxy
@@ -225,12 +221,10 @@ host-suffix,icloud-content.com,direct
 host-suffix,ihuoshanstatic.com,direct
 host-suffix,oaiusercontent.com,proxy
 host-suffix,rubiconproject.com,reject
-host-suffix,steamcommunity.com,proxy
 host-suffix,washingtonpost.com,proxy
 host-suffix,alipayobjects.com,direct
 host-suffix,creativecloud.com,proxy
 host-suffix,discoveryplus.com,proxy
-host-suffix,easyanticheat.net,proxy
 host-suffix,githubcopilot.com,proxy
 host-suffix,githubpreview.dev,proxy
 host-suffix,githubsupport.com,proxy
@@ -243,7 +237,6 @@ host-suffix,paypalobjects.com,proxy
 host-suffix,stackexchange.com,proxy
 host-suffix,stackoverflow.com,proxy
 host-suffix,tencent-cloud.com,direct
-host-suffix,valvesoftware.com,proxy
 host-suffix,aiv-delivery.net,proxy
 host-suffix,alibabacloud.com,direct
 host-suffix,apple-mapkit.com,direct
@@ -267,12 +260,9 @@ host-suffix,neteasegames.com,direct
 host-suffix,neteasegames.net,direct
 host-suffix,playgroundai.com,proxy
 host-suffix,redditstatic.com,proxy
-host-suffix,steamcontent.com,proxy
-host-suffix,steampowered.com,proxy
 host-suffix,surveymonkey.com,proxy
 host-suffix,telegram-cdn.org,proxy
 host-suffix,tencentgames.com,direct
-host-suffix,unrealengine.com,proxy
 host-suffix,woodfunction.com,direct
 host-suffix,alibaba-inc.com,direct
 host-suffix,aliyundrive.com,direct
@@ -311,7 +301,6 @@ host-suffix,producthunt.com,proxy
 host-suffix,redditmedia.com,proxy
 host-suffix,sourcegraph.com,proxy
 host-suffix,squarespace.com,proxy
-host-suffix,steamstatic.com,proxy
 host-suffix,sunborngame.com,direct
 host-suffix,talkingdata.com,reject
 host-suffix,tencentgames.co,direct
@@ -542,7 +531,6 @@ host-suffix,quillbot.com,proxy
 host-suffix,sambanova.ai,proxy
 host-suffix,showtime.com,proxy
 host-suffix,snapchat.com,proxy
-host-suffix,steamdb.info,proxy
 host-suffix,substack.com,proxy
 host-suffix,synthesia.io,proxy
 host-suffix,tdesktop.com,proxy
@@ -565,7 +553,6 @@ host-suffix,ximalaya.com,direct
 host-suffix,ximalaya.net,direct
 host-suffix,yumchina.com,direct
 host-suffix,zlongame.com,direct
-host-suffix,3dmgame.com,direct
 host-suffix,abematv.com,proxy
 host-suffix,adobecc.com,proxy
 host-suffix,aiv-cdn.net,proxy
@@ -619,7 +606,6 @@ host-suffix,gstatic.com,proxy
 host-suffix,hicloud.com,direct
 host-suffix,hongguo.com,direct
 host-suffix,hotstar.com,proxy
-host-suffix,hoyolab.com,proxy
 host-suffix,huoshan.com,direct
 host-suffix,huyacdn.com,direct
 host-suffix,ideogram.ai,proxy
@@ -699,7 +685,6 @@ host-suffix,antfin.com,direct
 host-suffix,apnews.com,proxy
 host-suffix,apple.news,direct
 host-suffix,archive.ph,proxy
-host-suffix,battle.net,proxy
 host-suffix,caiyun.com,direct
 host-suffix,capcut.com,proxy
 host-suffix,cohere.com,proxy
@@ -827,7 +812,6 @@ host-suffix,ctrip.com,direct
 host-suffix,cursor.sh,proxy
 host-suffix,dgtle.com,direct
 host-suffix,docker.io,proxy
-host-suffix,dota2.com,proxy
 host-suffix,douyu.com,direct
 host-suffix,fbcdn.net,proxy
 host-suffix,fbsbx.com,proxy
@@ -922,7 +906,6 @@ host-suffix,cmcc.com,direct
 host-suffix,cnbc.com,proxy
 host-suffix,cnet.com,proxy
 host-suffix,cnzz.com,reject
-host-suffix,csgo.com,proxy
 host-suffix,d-id.com,proxy
 host-suffix,dazn.com,proxy
 host-suffix,dazz.app,proxy
@@ -974,7 +957,6 @@ host-suffix,scite.ai,proxy
 host-suffix,snap.com,proxy
 host-suffix,sora.com,proxy
 host-suffix,soul.com,direct
-host-suffix,steam.tv,proxy
 host-suffix,suno.com,proxy
 host-suffix,sync.com,proxy
 host-suffix,temu.com,proxy
