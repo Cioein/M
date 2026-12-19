@@ -1002,19 +1002,12 @@ host-keyword,bytecdn,direct
 host-keyword,bytedance,direct
 host-keyword,bytedns,direct
 host-keyword,byteimg,direct
-host-keyword,deepseek,direct
-host-keyword,dongchedi,direct
 host-keyword,doubao,direct
 host-keyword,douyin,direct
-host-keyword,duoshan,direct
-host-keyword,faceu,direct
 host-keyword,fanqie,direct
-host-keyword,feishu,direct
 host-keyword,github-production,proxy
 host-keyword,hongguo,direct
 host-keyword,huoshan,direct
-host-keyword,ixigua,direct
-host-keyword,jianying,direct
 host-keyword,jinritemai,direct
 host-keyword,meituan,direct
 host-keyword,pstatp,direct
@@ -1022,15 +1015,12 @@ host-keyword,snssdk,direct
 host-keyword,taobao,direct
 host-keyword,telegram,proxy
 host-keyword,tencent,direct
-host-keyword,tiktok,proxy
 host-keyword,toutiao,direct
-host-keyword,ulikecam,direct
 host-keyword,volcengine,direct
 host-keyword,volces,direct
 host-keyword,wechat,direct
 host-keyword,xiaomi,direct
 host-keyword,youtube,proxy
-host-keyword,zhuxiaobang,direct
 host-keyword,zijie,direct
 
 user-agent,*12306*,direct
