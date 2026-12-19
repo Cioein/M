@@ -960,7 +960,7 @@ host-suffix,local,direct
 host-suffix,lan,direct
 host-suffix,home.arpa,direct
 
-host-wildcard,*googleanalytics.com,reject
+host-suffix,googleanalytics.com,reject
 
 host-keyword,weixin,direct
 host-keyword,aliyun,direct
