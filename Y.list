@@ -1136,7 +1136,6 @@ user-agent,*AMap*,direct
 user-agent,*aweme*,direct
 user-agent,*Caiyun*,direct
 user-agent,*CMCC*,direct
-user-agent,*DeepSeek*,direct
 user-agent,*Didi*,direct
 user-agent,*Doubao*,direct
 user-agent,*Douyin*,direct
@@ -1147,12 +1146,9 @@ user-agent,*Hongguo*,direct
 user-agent,*Huaxiaozhu*,direct
 user-agent,*Huya*,direct
 user-agent,*ICBC*,direct
-user-agent,*iQIYI*,direct
 user-agent,*JDApp*,direct
-user-agent,*Jiakaobaodian*,direct
 user-agent,*KFC*,direct
 user-agent,*Kugou*,direct
-user-agent,*MaoerFM*,direct
 user-agent,*McDonald*,direct
 user-agent,*Meituan*,direct
 user-agent,*MicroMessenger*,direct
@@ -1164,7 +1160,6 @@ user-agent,*Pinduoduo*,direct
 user-agent,*Pipixia*,direct
 user-agent,*PSBC*,direct
 user-agent,*Qishui*,direct
-user-agent,*QQLive*,direct
 user-agent,*QQMail*,direct
 user-agent,*QQMusic*,direct
 user-agent,*SoulApp*,direct
