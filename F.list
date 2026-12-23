@@ -688,6 +688,7 @@ host-keyword,bytecdn,direct
 host-keyword,bytedance,direct
 host-keyword,bytedns,direct
 host-keyword,byteimg,direct
+host-keyword,dazz,proxy
 host-keyword,deepseek,direct
 host-keyword,dongchedi,direct
 host-keyword,doubao,direct
