@@ -190,7 +190,6 @@ host-suffix,microsoftonline.com,direct
 host-suffix,apple-cloudkit.com,direct
 host-suffix,bilibilihelper.com,direct
 host-suffix,githubuniverse.com,proxy
-host-suffix,happy-elements.com,direct
 host-suffix,icloud-content.com,direct
 host-suffix,ihuoshanstatic.com,direct
 host-suffix,oaiusercontent.com,proxy
@@ -200,7 +199,6 @@ host-suffix,alipayobjects.com,direct
 host-suffix,githubcopilot.com,proxy
 host-suffix,githubpreview.dev,proxy
 host-suffix,githubsupport.com,proxy
-host-suffix,happyelements.com,direct
 host-suffix,hongguoduanju.com,direct
 host-suffix,huoshanstatic.com,direct
 host-suffix,jiakaobaodian.com,direct
@@ -210,7 +208,6 @@ host-suffix,tencent-cloud.com,direct
 host-suffix,valvesoftware.com,proxy
 host-suffix,alibabacloud.com,direct
 host-suffix,apple-mapkit.com,direct
-host-suffix,bilibiligame.net,direct
 host-suffix,cdn-telegram.org,proxy
 host-suffix,cdninstagram.com,proxy
 host-suffix,doubaostatic.com,direct
@@ -221,14 +218,10 @@ host-suffix,githubstatus.com,proxy
 host-suffix,huoshanvideo.net,direct
 host-suffix,huoshanzhibo.com,direct
 host-suffix,huoshanzhibo.net,direct
-host-suffix,mobileztgame.com,direct
-host-suffix,neteasegames.com,direct
-host-suffix,neteasegames.net,direct
 host-suffix,redditstatic.com,proxy
 host-suffix,steamcontent.com,proxy
 host-suffix,steampowered.com,proxy
 host-suffix,telegram-cdn.org,proxy
-host-suffix,tencentgames.com,direct
 host-suffix,woodfunction.com,direct
 host-suffix,alibaba-inc.com,direct
 host-suffix,aliyundrive.com,direct
@@ -237,8 +230,6 @@ host-suffix,apple-relay.com,direct
 host-suffix,baichuan-ai.com,direct
 host-suffix,bankofchina.com,direct
 host-suffix,bilibili996.com,direct
-host-suffix,bilibiligame.cn,direct
-host-suffix,bilibiligame.co,direct
 host-suffix,bilibilipay.com,direct
 host-suffix,bilibilitoy.com,direct
 host-suffix,bilibiliyoo.com,direct
@@ -253,10 +244,7 @@ host-suffix,huaweicloud.com,direct
 host-suffix,ixiguavideo.com,direct
 host-suffix,redditmedia.com,proxy
 host-suffix,steamstatic.com,proxy
-host-suffix,sunborngame.com,direct
 host-suffix,talkingdata.com,reject
-host-suffix,tencentgames.co,direct
-host-suffix,tencentgames.us,direct
 host-suffix,xiaohongshu.com,direct
 host-suffix,xichuangzhu.com,direct
 host-suffix,beatsbydre.com,direct
@@ -279,13 +267,11 @@ host-suffix,huaxiaozhu.com,direct
 host-suffix,huggingface.co,proxy
 host-suffix,icourse163.org,direct
 host-suffix,larkoffice.com,direct
-host-suffix,lilithgame.com,direct
 host-suffix,nflxsearch.net,proxy
 host-suffix,protonmail.com,proxy
 host-suffix,push-apple.com,direct
 host-suffix,quantcount.com,reject
 host-suffix,quantserve.com,reject
-host-suffix,seasungame.com,direct
 host-suffix,sensorsdata.cn,reject
 host-suffix,sharepoint.com,direct
 host-suffix,spotifycdn.com,proxy
@@ -295,7 +281,6 @@ host-suffix,toutiaoimg.com,direct
 host-suffix,volcengine.com,direct
 host-suffix,xiaojukeji.com,direct
 host-suffix,shenshiads.com,reject
-host-suffix,zulonggame.com,direct
 host-suffix,360buyimg.com,direct
 host-suffix,alikunlun.com,direct
 host-suffix,alikunlun.net,direct
@@ -344,7 +329,6 @@ host-suffix,yangkeduo.com,direct
 host-suffix,yigemuhan.com,direct
 host-suffix,yunshanfu.com,direct
 host-suffix,zfrontier.com,direct
-host-suffix,zlonggame.com,direct
 host-suffix,aliyuncs.com,direct
 host-suffix,antgroup.com,direct
 host-suffix,applepay.com,direct
@@ -354,8 +338,6 @@ host-suffix,autonavi.com,direct
 host-suffix,baichuan.com,direct
 host-suffix,bilibili.com,direct
 host-suffix,bilibili.net,direct
-host-suffix,biligame.com,direct
-host-suffix,biligame.net,direct
 host-suffix,biliintl.com,proxy
 host-suffix,bilivideo.cn,direct
 host-suffix,cmbchina.com,direct
@@ -365,12 +347,10 @@ host-suffix,deepseek.com,direct
 host-suffix,deepseek.net,direct
 host-suffix,dianping.com,direct
 host-suffix,douyinec.com,direct
-host-suffix,eggparty.com,direct
 host-suffix,facebook.com,proxy
 host-suffix,facebook.net,proxy
 host-suffix,hailuoai.com,direct
 host-suffix,ixiguapi.com,direct
-host-suffix,kurogame.com,direct
 host-suffix,minimax.chat,direct
 host-suffix,minimaxi.com,direct
 host-suffix,missevan.com,direct
@@ -392,8 +372,6 @@ host-suffix,windsurf.com,proxy
 host-suffix,ximalaya.com,direct
 host-suffix,ximalaya.net,direct
 host-suffix,yumchina.com,direct
-host-suffix,zlongame.com,direct
-host-suffix,3dmgame.com,direct
 host-suffix,aixigua.com,direct
 host-suffix,alibaba.com,direct
 host-suffix,alitrip.com,direct
@@ -409,8 +387,6 @@ host-suffix,bilibili.cn,direct
 host-suffix,bilibili.co,direct
 host-suffix,bilibili.li,direct
 host-suffix,bilibili.tv,proxy
-host-suffix,biligame.cn,direct
-host-suffix,biligame.co,direct
 host-suffix,cainiao.com,direct
 host-suffix,chatgpt.com,proxy
 host-suffix,codeium.com,proxy
@@ -436,7 +412,6 @@ host-suffix,meituan.net,direct
 host-suffix,minimax.com,direct
 host-suffix,moonshot.ai,direct
 host-suffix,moonshot.cn,direct
-host-suffix,mztgame.com,direct
 host-suffix,netease.com,direct
 host-suffix,netflix.com,proxy
 host-suffix,netflix.net,proxy
@@ -527,15 +502,12 @@ host-suffix,tiktok.com,proxy
 host-suffix,vercel.com,proxy
 host-suffix,volces.com,direct
 host-suffix,wechat.com,direct
-host-suffix,wegame.com,direct
 host-suffix,weixin.com,direct
-host-suffix,xdgame.com,direct
 host-suffix,xhscdn.com,direct
 host-suffix,xiaomi.com,direct
 host-suffix,xiaomi.net,direct
 host-suffix,innoads.cn,reject
 host-suffix,zhipuai.cn,direct
-host-suffix,ztgame.com,direct
 host-suffix,zuiyou.com,direct
 host-suffix,12123.com,direct
 host-suffix,12306.com,direct
@@ -554,7 +526,6 @@ host-suffix,douyu.com,direct
 host-suffix,fbcdn.net,proxy
 host-suffix,fbsbx.com,proxy
 host-suffix,fburl.com,proxy
-host-suffix,ga-me.com,direct
 host-suffix,gaode.com,direct
 host-suffix,ggpht.com,proxy
 host-suffix,github.io,proxy
@@ -636,7 +607,6 @@ host-suffix,163.com,direct
 host-suffix,1drv.ms,direct
 host-suffix,ghcr.io,proxy
 host-suffix,huya.cn,direct
-host-suffix,ieg.com,direct
 host-suffix,kfc.com,direct
 host-suffix,kimi.ai,direct
 host-suffix,line.me,proxy
