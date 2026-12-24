@@ -31,7 +31,6 @@ host,hmma.baidu.com,reject
 host,mon.snssdk.com,reject
 host,ad.toutiao.com,reject
 host,ad.zijieapi.com,reject
-host,download.jetbrains.com,direct
 host,tv.apple.com,proxy
 host,upos-sz-mirroralibstar1.bilivideo.com,proxy
 host,upos-sz-mirrorcosbstar1.bilivideo.com,proxy
@@ -194,8 +193,6 @@ host-suffix,githubsupport.com,proxy
 host-suffix,hongguoduanju.com,direct
 host-suffix,huoshanstatic.com,direct
 host-suffix,jiakaobaodian.com,direct
-host-suffix,stackexchange.com,proxy
-host-suffix,stackoverflow.com,proxy
 host-suffix,tencent-cloud.com,direct
 host-suffix,alibabacloud.com,direct
 host-suffix,apple-mapkit.com,direct
@@ -286,7 +283,6 @@ host-suffix,githubapp.com,proxy
 host-suffix,growingio.com,reject
 host-suffix,hongguotv.com,direct
 host-suffix,instagram.com,proxy
-host-suffix,jetbrains.com,proxy
 host-suffix,mcdonalds.com,direct
 host-suffix,messenger.com,proxy
 host-suffix,microsoft.com,direct
@@ -297,7 +293,6 @@ host-suffix,ovitalmap.com,direct
 host-suffix,perplexity.ai,proxy
 host-suffix,pinduoduo.com,direct
 host-suffix,qishuiyin.com,direct
-host-suffix,rust-lang.org,proxy
 host-suffix,sensetime.com,direct
 host-suffix,tanchishe.com,direct
 host-suffix,tiktokcdn.com,proxy
@@ -344,7 +339,6 @@ host-suffix,telegram.dog,proxy
 host-suffix,telegram.org,proxy
 host-suffix,unionpay.com,direct
 host-suffix,wikidata.org,proxy
-host-suffix,windsurf.com,proxy
 host-suffix,ximalaya.com,direct
 host-suffix,ximalaya.net,direct
 host-suffix,yumchina.com,direct
@@ -364,7 +358,6 @@ host-suffix,bilibili.li,direct
 host-suffix,bilibili.tv,proxy
 host-suffix,cainiao.com,direct
 host-suffix,chatgpt.com,proxy
-host-suffix,codeium.com,proxy
 host-suffix,ct10000.com,direct
 host-suffix,deepseek.ai,direct
 host-suffix,douyucdn.cn,direct
@@ -379,7 +372,6 @@ host-suffix,huoshan.com,direct
 host-suffix,huyacdn.com,direct
 host-suffix,jdcloud.com,direct
 host-suffix,jiaxiao.com,direct
-host-suffix,lmstudio.ai,proxy
 host-suffix,maoerfm.com,direct
 host-suffix,meituan.com,direct
 host-suffix,meituan.net,direct
@@ -387,7 +379,6 @@ host-suffix,minimax.com,direct
 host-suffix,moonshot.ai,direct
 host-suffix,moonshot.cn,direct
 host-suffix,netease.com,direct
-host-suffix,netlify.com,proxy
 host-suffix,outlook.com,direct
 host-suffix,pipixia.com,direct
 host-suffix,qingting.fm,direct
@@ -418,8 +409,6 @@ host-suffix,apple.news,direct
 host-suffix,caiyun.com,direct
 host-suffix,capcut.com,proxy
 host-suffix,criteo.com,reject
-host-suffix,cursor.com,proxy
-host-suffix,docker.com,proxy
 host-suffix,doubao.com,direct
 host-suffix,douyin.com,direct
 host-suffix,fanqie.com,direct
@@ -427,8 +416,6 @@ host-suffix,feizhu.com,direct
 host-suffix,fliggy.com,direct
 host-suffix,github.com,proxy
 host-suffix,github.dev,proxy
-host-suffix,gitlab.com,proxy
-host-suffix,golang.org,proxy
 host-suffix,google.com,proxy
 host-suffix,hotjar.com,reject
 host-suffix,huyatv.com,direct
@@ -441,14 +428,12 @@ host-suffix,musical.ly,proxy
 host-suffix,netease.im,direct
 host-suffix,nodejs.org,proxy
 host-suffix,office.com,direct
-host-suffix,ollama.com,proxy
 host-suffix,openai.com,proxy
 host-suffix,ovital.com,direct
 host-suffix,ovital.net,direct
 host-suffix,pddcdn.com,direct
 host-suffix,pddpic.com,direct
 host-suffix,pstatp.com,direct
-host-suffix,python.org,proxy
 host-suffix,qishui.com,direct
 host-suffix,qqmail.com,direct
 host-suffix,segment.io,reject
@@ -462,7 +447,6 @@ host-suffix,taobao.net,direct
 host-suffix,telegra.ph,proxy
 host-suffix,telesco.pe,proxy
 host-suffix,tiktok.com,proxy
-host-suffix,vercel.com,proxy
 host-suffix,volces.com,direct
 host-suffix,wechat.com,direct
 host-suffix,weixin.com,direct
@@ -482,9 +466,7 @@ host-suffix,bili22.cn,direct
 host-suffix,bili33.cn,direct
 host-suffix,claude.ai,proxy
 host-suffix,ctrip.com,direct
-host-suffix,cursor.sh,proxy
 host-suffix,dgtle.com,direct
-host-suffix,docker.io,proxy
 host-suffix,douyu.com,direct
 host-suffix,fbcdn.net,proxy
 host-suffix,fbsbx.com,proxy
@@ -508,8 +490,6 @@ host-suffix,kugou.net,direct
 host-suffix,maoer.com,direct
 host-suffix,miimg.com,direct
 host-suffix,mtime.com,direct
-host-suffix,npmjs.com,proxy
-host-suffix,npmjs.org,proxy
 host-suffix,openx.net,reject
 host-suffix,pipix.com,direct
 host-suffix,proton.me,proxy
