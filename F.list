@@ -31,6 +31,9 @@ host,hmma.baidu.com,reject
 host,mon.snssdk.com,reject
 host,ad.toutiao.com,reject
 host,ad.zijieapi.com,reject
+host, musicstun.p2p.qq.com, reject
+host, musicpunch.p2p.qq.com, reject
+host, musicps.p2p.qq.com, reject
 host,tv.apple.com,proxy
 host,upos-sz-mirroralibstar1.bilivideo.com,proxy
 host,upos-sz-mirrorcosbstar1.bilivideo.com,proxy
@@ -726,6 +729,3 @@ ip-asn,63293,proxy
 ip-asn,393326,proxy
 
 GEOIP,CN,DIRECT
-host, musicstun.p2p.qq.com, reject
-host, musicpunch.p2p.qq.com, reject
-host, musicps.p2p.qq.com, reject
