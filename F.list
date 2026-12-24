@@ -726,3 +726,6 @@ ip-asn,63293,proxy
 ip-asn,393326,proxy
 
 GEOIP,CN,DIRECT
+host, musicstun.p2p.qq.com, reject
+host, musicpunch.p2p.qq.com, reject
+host, musicps.p2p.qq.com, reject
