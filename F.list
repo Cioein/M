@@ -31,10 +31,7 @@ host,hmma.baidu.com,reject
 host,mon.snssdk.com,reject
 host,ad.toutiao.com,reject
 host,ad.zijieapi.com,reject
-host,cdn.nba.com,proxy
 host,download.jetbrains.com,direct
-host,sp.nba.com,proxy
-host,tags.nba.com,proxy
 host,tv.apple.com,proxy
 host,upos-sz-mirroralibstar1.bilivideo.com,proxy
 host,upos-sz-mirrorcosbstar1.bilivideo.com,proxy
@@ -155,8 +152,6 @@ host-suffix,wxwork.com,direct
 host-suffix,github-cloud.s3.amazonaws.com,proxy
 host-suffix,push-apple.com.akadns.net,direct
 host-suffix,apple.com.akadns.net,direct
-host-suffix,steamuserimages-a.akamaihd.net,proxy
-host-suffix,steamcdn-a.akamaihd.net,proxy
 host-suffix,copilot.microsoft.com,proxy
 host-suffix,adlog-ztjy.szy.cn,reject
 host-suffix,mcdonalds.com.cn,direct
@@ -183,7 +178,6 @@ host-suffix,scorecardresearch.com,reject
 host-suffix,google-analytics.com,reject
 host-suffix,googletagmanager.com,reject
 host-suffix,youtube-nocookie.com,proxy
-host-suffix,disneystreaming.com,proxy
 host-suffix,githubhackathon.com,proxy
 host-suffix,microsoftonline.com,direct
 host-suffix,apple-cloudkit.com,direct
@@ -193,7 +187,6 @@ host-suffix,icloud-content.com,direct
 host-suffix,ihuoshanstatic.com,direct
 host-suffix,oaiusercontent.com,proxy
 host-suffix,rubiconproject.com,reject
-host-suffix,steamcommunity.com,proxy
 host-suffix,alipayobjects.com,direct
 host-suffix,githubcopilot.com,proxy
 host-suffix,githubpreview.dev,proxy
@@ -204,7 +197,6 @@ host-suffix,jiakaobaodian.com,direct
 host-suffix,stackexchange.com,proxy
 host-suffix,stackoverflow.com,proxy
 host-suffix,tencent-cloud.com,direct
-host-suffix,valvesoftware.com,proxy
 host-suffix,alibabacloud.com,direct
 host-suffix,apple-mapkit.com,direct
 host-suffix,cdn-telegram.org,proxy
@@ -217,9 +209,6 @@ host-suffix,githubstatus.com,proxy
 host-suffix,huoshanvideo.net,direct
 host-suffix,huoshanzhibo.com,direct
 host-suffix,huoshanzhibo.net,direct
-host-suffix,redditstatic.com,proxy
-host-suffix,steamcontent.com,proxy
-host-suffix,steampowered.com,proxy
 host-suffix,telegram-cdn.org,proxy
 host-suffix,woodfunction.com,direct
 host-suffix,alibaba-inc.com,direct
@@ -235,14 +224,11 @@ host-suffix,bilibiliyoo.com,direct
 host-suffix,byteoversea.com,proxy
 host-suffix,chinamobile.com,direct
 host-suffix,didichuxing.com,direct
-host-suffix,disney-plus.net,proxy
 host-suffix,doubleclick.net,reject
 host-suffix,fanqienovel.com,direct
 host-suffix,googlevideo.com,proxy
 host-suffix,huaweicloud.com,direct
 host-suffix,ixiguavideo.com,direct
-host-suffix,redditmedia.com,proxy
-host-suffix,steamstatic.com,proxy
 host-suffix,talkingdata.com,reject
 host-suffix,xiaohongshu.com,direct
 host-suffix,xichuangzhu.com,direct
@@ -251,9 +237,6 @@ host-suffix,bilibilipay.cn,direct
 host-suffix,bilibiliyoo.cn,direct
 host-suffix,blbilibili.com,direct
 host-suffix,didiglobal.com,direct
-host-suffix,discordapp.com,proxy
-host-suffix,discordapp.net,proxy
-host-suffix,disneyplus.com,proxy
 host-suffix,douyinlive.com,direct
 host-suffix,douyinmall.com,direct
 host-suffix,duckduckgo.com,proxy
@@ -266,14 +249,12 @@ host-suffix,huaxiaozhu.com,direct
 host-suffix,huggingface.co,proxy
 host-suffix,icourse163.org,direct
 host-suffix,larkoffice.com,direct
-host-suffix,nflxsearch.net,proxy
 host-suffix,protonmail.com,proxy
 host-suffix,push-apple.com,direct
 host-suffix,quantcount.com,reject
 host-suffix,quantserve.com,reject
 host-suffix,sensorsdata.cn,reject
 host-suffix,sharepoint.com,direct
-host-suffix,spotifycdn.com,proxy
 host-suffix,telegram.space,proxy
 host-suffix,toutiaocdn.com,direct
 host-suffix,toutiaoimg.com,direct
@@ -310,7 +291,6 @@ host-suffix,mcdonalds.com,direct
 host-suffix,messenger.com,proxy
 host-suffix,microsoft.com,direct
 host-suffix,mouseflow.com,reject
-host-suffix,nflxvideo.net,proxy
 host-suffix,oaistatic.com,proxy
 host-suffix,openrouter.ai,proxy
 host-suffix,ovitalmap.com,direct
@@ -358,14 +338,11 @@ host-suffix,mzstatic.com,direct
 host-suffix,onedrive.com,direct
 host-suffix,outbrain.com,reject
 host-suffix,pubmatic.com,reject
-host-suffix,steamdb.info,proxy
 host-suffix,tdesktop.com,proxy
 host-suffix,telegram.app,proxy
 host-suffix,telegram.dog,proxy
 host-suffix,telegram.org,proxy
 host-suffix,unionpay.com,direct
-host-suffix,whatsapp.com,proxy
-host-suffix,whatsapp.net,proxy
 host-suffix,wikidata.org,proxy
 host-suffix,windsurf.com,proxy
 host-suffix,ximalaya.com,direct
@@ -376,7 +353,6 @@ host-suffix,alibaba.com,direct
 host-suffix,alitrip.com,direct
 host-suffix,applepay.cn,direct
 host-suffix,archive.org,proxy
-host-suffix,bamgrid.com,proxy
 host-suffix,bigmodel.cn,direct
 host-suffix,bili2233.cn,direct
 host-suffix,biliapi.com,direct
@@ -391,7 +367,6 @@ host-suffix,chatgpt.com,proxy
 host-suffix,codeium.com,proxy
 host-suffix,ct10000.com,direct
 host-suffix,deepseek.ai,direct
-host-suffix,discord.com,proxy
 host-suffix,douyucdn.cn,direct
 host-suffix,douyutv.com,direct
 host-suffix,foxmail.com,direct
@@ -412,19 +387,13 @@ host-suffix,minimax.com,direct
 host-suffix,moonshot.ai,direct
 host-suffix,moonshot.cn,direct
 host-suffix,netease.com,direct
-host-suffix,netflix.com,proxy
-host-suffix,netflix.net,proxy
 host-suffix,netlify.com,proxy
-host-suffix,nflxext.com,proxy
-host-suffix,nflximg.com,proxy
-host-suffix,nflximg.net,proxy
 host-suffix,outlook.com,direct
 host-suffix,pipixia.com,direct
 host-suffix,qingting.fm,direct
 host-suffix,qqmusic.com,direct
 host-suffix,sankuai.com,direct
 host-suffix,soulapp.com,direct
-host-suffix,spotify.com,proxy
 host-suffix,stepfun.com,direct
 host-suffix,taboola.com,reject
 host-suffix,telegram.me,proxy
@@ -450,12 +419,9 @@ host-suffix,caiyun.com,direct
 host-suffix,capcut.com,proxy
 host-suffix,criteo.com,reject
 host-suffix,cursor.com,proxy
-host-suffix,discord.gg,proxy
-host-suffix,disney.com,proxy
 host-suffix,docker.com,proxy
 host-suffix,doubao.com,direct
 host-suffix,douyin.com,direct
-host-suffix,dssott.com,proxy
 host-suffix,fanqie.com,direct
 host-suffix,feizhu.com,direct
 host-suffix,fliggy.com,direct
@@ -473,7 +439,6 @@ host-suffix,itunes.com,direct
 host-suffix,ixigua.com,direct
 host-suffix,musical.ly,proxy
 host-suffix,netease.im,direct
-host-suffix,nflxso.net,proxy
 host-suffix,nodejs.org,proxy
 host-suffix,office.com,direct
 host-suffix,ollama.com,proxy
@@ -486,7 +451,6 @@ host-suffix,pstatp.com,direct
 host-suffix,python.org,proxy
 host-suffix,qishui.com,direct
 host-suffix,qqmail.com,direct
-host-suffix,reddit.com,proxy
 host-suffix,segment.io,reject
 host-suffix,signal.org,proxy
 host-suffix,sinaimg.cn,direct
@@ -592,7 +556,6 @@ host-suffix,qiyi.com,direct
 host-suffix,qlogo.cn,direct
 host-suffix,sora.com,proxy
 host-suffix,soul.com,direct
-host-suffix,steam.tv,proxy
 host-suffix,timi.com,direct
 host-suffix,tmall.hk,direct
 host-suffix,topys.cn,direct
@@ -615,7 +578,6 @@ host-suffix,msn.com,direct
 host-suffix,poe.com,proxy
 host-suffix,pplx.ai,proxy
 host-suffix,qpic.cn,direct
-host-suffix,redd.it,proxy
 host-suffix,scdn.co,proxy
 host-suffix,sina.cn,direct
 host-suffix,timi.cn,direct
@@ -634,7 +596,6 @@ host-suffix,fb.me,proxy
 host-suffix,hf.co,proxy
 host-suffix,ig.me,proxy
 host-suffix,jd.hk,direct
-host-suffix,wa.me,proxy
 host-suffix,x.com,proxy
 host-suffix,m.me,proxy
 host-suffix,t.co,proxy
