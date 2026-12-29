@@ -606,6 +606,7 @@ host-suffix,bestbuy.com,proxy
 host-suffix,bigmodel.cn,direct
 host-suffix,bili2233.cn,direct
 host-suffix,biliapi.com,direct
+host,grpc.biliapi.net,reject
 host-suffix,biliapi.net,direct
 host-suffix,bilibili.cc,direct
 host-suffix,bilibili.cn,direct
