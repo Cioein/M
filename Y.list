@@ -605,7 +605,6 @@ host-suffix,behance.net,proxy
 host-suffix,bestbuy.com,proxy
 host-suffix,bigmodel.cn,direct
 host-suffix,bili2233.cn,direct
-host,cm.bilibili.com,reject
 host-suffix,biliapi.com,direct
 host-suffix,biliapi.net,direct
 host-suffix,bilibili.cc,direct
